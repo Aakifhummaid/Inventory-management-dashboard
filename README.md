@@ -32,8 +32,9 @@ The dashboard provides a clear overview of inventory KPIs, stock availability, a
 
 
 ## Project Files
--  – Excel workbook containing the dataset, analysis, and interactive dashboard.
--  – Dashboard screenshot.
+
+Inventory_Management_Dashboard.xlsx – Excel workbook containing the raw dataset, analysis, calculations, and interactive dashboard.
+Dashboard_Preview.png – Screenshot showcasing the final dashboard
 
 ## Business Value
 This dashboard helps improve inventory visibility, identify potential stock shortages, monitor stock availability, and support better inventory planning.
